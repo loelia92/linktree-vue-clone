@@ -13,6 +13,7 @@
     "format:check": "prettier --check src/"
   },
   "dependencies": {
+    "@cloudflare/vite-plugin": "^1.36.4",
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.0",
     "eslint": "^10.3.0",
@@ -26,6 +27,7 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.6",
     "prettier-plugin-tailwindcss": "^0.8.0",
-    "vite": "^8.0.12"
+    "vite": "^8.0.12",
+    "wrangler": "^4.90.1"
   }
 }
