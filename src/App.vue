@@ -1,5 +1,7 @@
 <template>
-  <div class="min-h-screen bg-linear-to-br from-gray-900 via-gray-800 to-gray-900 font-sans">
+  <div
+    class="from-fuchsia-1000 min-h-screen bg-linear-to-b bg-linear-to-br via-fuchsia-900 to-indigo-600 font-sans"
+  >
     <RouterView />
   </div>
 </template>

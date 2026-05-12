@@ -11,7 +11,7 @@ const profile = ref({
     {
       id: 1,
       title: 'GitHub',
-      url: 'https://github.com/rromanv',
+      url: 'https://github.com/loelia92',
       icon: 'code',
       description: 'Check out my projects',
     },
@@ -22,6 +22,13 @@ const profile = ref({
       icon: 'briefcase',
       description: 'Connect with me professionally',
     },
+    {
+      id: 3,
+      title: 'Expense Splitter Vue',
+      url: 'https://github.com/loelia92/expense-splitter-vue',
+      icon: 'github',
+      description: 'checkout my Vue.js project',
+    },
   ],
 })
 </script>
@@ -31,7 +38,7 @@ const profile = ref({
     <!-- Profile Header -->
     <div class="mb-8 flex flex-col items-center text-center">
       <div
-        class="mb-4 h-24 w-24 overflow-hidden rounded-full border-4 border-green-400 shadow-lg shadow-green-500/20 sm:h-32 sm:w-32"
+        class="mb-4 h-24 w-24 overflow-hidden rounded-full border-4 border-purple-400 shadow-lg shadow-purple-500/20 sm:h-32 sm:w-32"
       >
         <img
           :src="profile.avatar"
@@ -39,10 +46,10 @@ const profile = ref({
           class="h-full w-full object-cover"
         />
       </div>
-      <h1 class="font-display mb-2 text-2xl font-bold text-white sm:text-3xl">
+      <h1 class="mb-2 font-display text-2xl font-bold text-shadow-pink-400 sm:text-3xl">
         {{ profile.name }}
       </h1>
-      <p class="max-w-xs text-gray-300 sm:text-lg">{{ profile.slogan }}</p>
+      <p class="max-w-xs text-purple-300 sm:text-lg">{{ profile.slogan }}</p>
     </div>
 
     <!-- Link List -->
@@ -60,7 +67,7 @@ const profile = ref({
     <!-- Navigate to Info -->
     <RouterLink
       to="/info"
-      class="mt-8 text-sm text-gray-400 underline-offset-4 transition-colors duration-200 hover:text-green-400 hover:underline"
+      class="mt-8 text-sm text-rose-400 underline-offset-4 transition-colors duration-200 hover:text-rose-400 hover:underline"
     >
       About me →
     </RouterLink>
