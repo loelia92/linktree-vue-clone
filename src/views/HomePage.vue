@@ -6,7 +6,7 @@ const profile = ref({
   name: 'Loelia Cab',
   slogan: 'Full Stack Developer and Teacher',
   avatar:
-    'https://api.dicebear.com/9.x/avataaars/svg?seed=Jack&accessories=sunglasses&accessoriesColor=25557c&accessoriesProbability=90&clothesColor=25557c&clothing=hoodie&clothingGraphic=pizza&eyebrows=defaultNatural&eyes=default&facialHair[]&facialHairColor[]&facialHairProbability=0&hairColor=4a312c&hatColor[]&mouth=twinkle&skinColor=edb98a&top=shortFlat&backgroundColor=c0aede',
+    'https://api.dicebear.com/9.x/lorelei/svg?seed=animeGirlPink&backgroundColor=ffd1dc&eyes=variant23&mouth=happy05&hair=variant14&hairColor=3b2a21',
   links: [
     {
       id: 1,
