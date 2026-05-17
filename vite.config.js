@@ -8,6 +8,7 @@ import { cloudflare } from '@cloudflare/vite-plugin'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/linktree-vue-clone/',
   plugins: [vue(), tailwindcss(), cloudflare()],
   resolve: {
     alias: {
