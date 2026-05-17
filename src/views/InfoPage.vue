@@ -5,8 +5,8 @@ const bio = ref({
   name: 'Loelia Cab',
   avatar:
     'https://api.dicebear.com/9.x/lorelei/svg?seed=animeGirlPink&backgroundColor=ffd1dc&eyes=variant23&mouth=happy05&hair=variant14&hairColor=3b2a21',
-  about: `I'm a passionate full-stach developer with experience building modern web applications. I specialize in Vue.js, React, and Node.js, and I love creating beautiful, user-friendly interfaces that make a difference. I'm also a pasionate Adjunct Teacher at STC.`,
-  skills: ['Vue.js', 'React', 'Typescript', 'Node.js', 'Tailwind CSS'],
+  about: `I am a passionate developer that is currently learning web development and programming. I enjoy working on coding projects, honing my abilities, and learning new technologies like Vue.js, JavaScript, and C++.`,
+  skills: ['HTML', 'Python', 'C#', 'C++', 'JavaScript', 'Cisco Networking'],
   email: 'lcab@stu.southtexascollege.edu',
   location: 'Mission, Tx',
 })
@@ -16,7 +16,7 @@ const bio = ref({
   <main class="flex min-h-screen flex-col items-center px-4 py-8 sm:py-12">
     <RouterLink
       to="/"
-      class="my-8 self-start text-sm text-gray-400 underline-offset-4 transition-colors duration-200 hover:text-green-400 hover:underline"
+      class="my-8 self-start text-sm text-purple-400 underline-offset-4 transition-colors duration-200 hover:text-purple-400 hover:underline"
     >
       ← Back to Links
     </RouterLink>
@@ -28,7 +28,7 @@ const bio = ref({
       <!-- Header -->
       <div class="mb-6 flex flex-col items-center text-center sm:flex-row sm:text-left">
         <div
-          class="mb-4 h-20 w-20 shrink-0 overflow-hidden rounded-full border-4 border-green-400 sm:mr-6 sm:mb-0"
+          class="mb-4 h-20 w-20 shrink-0 overflow-hidden rounded-full border-4 border-violet-400 sm:mr-6 sm:mb-0"
         >
           <img
             :src="bio.avatar"
@@ -37,25 +37,25 @@ const bio = ref({
           />
         </div>
         <div>
-          <h1 class="mb-1 font-display text-2xl font-bold text-white">{{ bio.name }}</h1>
-          <p class="text-sm text-gray-400">📍 {{ bio.location }}</p>
+          <h1 class="mb-1 font-display text-2xl font-bold text-purple-600">{{ bio.name }}</h1>
+          <p class="text-sm text-red-400">📍 {{ bio.location }}</p>
         </div>
       </div>
 
       <!-- About Section -->
       <div class="mb-6">
-        <h2 class="mb-3 text-lg font-semibold text-white">About</h2>
-        <p class="leading-relaxed text-gray-300">{{ bio.about }}</p>
+        <h2 class="mb-3 text-lg font-semibold text-pink-300">About</h2>
+        <p class="leading-relaxed text-purple-300">{{ bio.about }}</p>
       </div>
 
       <!-- Skills Section -->
       <div class="mb-6">
-        <h2 class="mb-3 text-lg font-semibold text-white">Skills</h2>
+        <h2 class="mb-3 text-lg font-semibold text-pink-300">Skills</h2>
         <div class="flex flex-wrap gap-2">
           <span
             v-for="skill in bio.skills"
             :key="skill"
-            class="rounded-full bg-green-900/50 px-3 py-1 text-sm text-green-300"
+            class="rounded-full bg-pink-600/50 px-3 py-1 text-sm text-purple-300"
           >
             {{ skill }}
           </span>
@@ -64,10 +64,10 @@ const bio = ref({
 
       <!-- Contact -->
       <div>
-        <h2 class="mb-3 text-lg font-semibold text-white">Get in Touch</h2>
+        <h2 class="mb-3 text-lg font-semibold text-pink-300">Get in Touch</h2>
         <a
           :href="`mailto:${bio.email}`"
-          class="group inline-flex items-center gap-2 rounded-xl bg-green-500 px-6 py-3 font-medium text-white shadow-lg shadow-green-500/30 transition-all duration-200 hover:scale-105 hover:bg-green-600 hover:shadow-xl hover:shadow-green-500/40 active:scale-95"
+          class="group inline-flex items-center gap-2 rounded-xl bg-pink-500 px-6 py-3 font-medium text-white shadow-lg shadow-pink-500/30 transition-all duration-200 hover:scale-105 hover:bg-pink-600 hover:shadow-xl hover:shadow-pink-500/40 active:scale-95"
         >
           <svg
             data-slot="icon"
