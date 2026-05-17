@@ -18,7 +18,7 @@ const profile = ref({
     {
       id: 2,
       title: 'Linkedin',
-      url: 'https://linkedin.com',
+      url: 'https://www.linkedin.com/in/loeliacab/',
       icon: 'briefcase',
       description: 'Connect with me professionally',
     },
